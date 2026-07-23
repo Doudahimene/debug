@@ -1,0 +1,49 @@
+# React Developer Tools Debugging Process
+
+## Objective
+The purpose of this exercise was to use React Developer Tools to inspect the component hierarchy, identify issues related to props and state, and ensure that the React application functions correctly after debugging.
+
+## Debugging Process
+
+### 1. Opened React Developer Tools
+- Launched the sample React application.
+- Opened the browser's Developer Tools and selected the **React** tab.
+- Inspected the component tree to understand the application's structure.
+
+### 2. Inspected Component Props
+- Selected each component in the React Components panel.
+- Verified that the correct props were being passed from parent components to child components.
+- Confirmed that all required data, such as player information, was displayed correctly.
+
+### 3. Checked Component State
+- Examined the state of components using the React Developer Tools.
+- Ensured that state values were initialized correctly.
+- Verified that state updates occurred as expected when interacting with the application.
+
+### 4. Identified Issues
+The following issues were checked during debugging:
+- Incorrect or missing props.
+- Unexpected state values.
+- Components not re-rendering after state changes.
+- Data rendering inconsistencies.
+
+### 5. Implemented Solutions
+To resolve the identified issues:
+- Corrected prop names to match the expected values.
+- Passed all required props from parent components.
+- Updated state using React state management instead of directly modifying state.
+- Verified component rendering after each change.
+
+## Verification
+
+After applying the fixes:
+- All components received the correct props.
+- State values updated correctly.
+- Components re-rendered as expected.
+- Player information displayed accurately.
+- No rendering or prop-related issues remained.
+- The application behaved as intended during testing.
+
+## Conclusion
+
+React Developer Tools provided an effective way to inspect the component hierarchy, monitor props and state, and quickly identify issues. After debugging, the application functioned correctly, with all identified problems successfully resolved.
